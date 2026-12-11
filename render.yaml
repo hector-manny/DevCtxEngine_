@@ -1,0 +1,24 @@
+# Render deployment for the DevCtxEngine dashboard (Blueprint).
+#
+# Render auto-detects this file on a connected repo. The build compiles DuckDB
+# from source, so the free/starter plans may run out of build memory — use at
+# least the "standard" plan. Set OPENAI_API_KEY and the DEVCTX_SUPABASE_* vars
+# in the dashboard (marked sync:false so they are not stored in git).
+services:
+  - type: web
+    name: devctxengine-demo
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: standard
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: DEVCTX_SUPABASE_URL
+        sync: false
+      - key: DEVCTX_SUPABASE_KEY
+        sync: false
+      - key: DEVCTX_SUPABASE_TEAM
+        sync: false

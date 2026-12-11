@@ -1,0 +1,32 @@
+# Fly.io deployment for the DevCtxEngine dashboard.
+#
+#   fly launch --no-deploy        # creates/claims the app, keeps this file
+#   fly deploy                    # builds the Dockerfile on a remote builder
+#
+# The build compiles DuckDB from source + pulls the ONNX Runtime (~20-25 min);
+# Fly's remote builder has enough RAM. Supabase/OpenAI keys are secrets, not
+# baked into the image:
+#
+#   fly secrets set OPENAI_API_KEY=sk-...
+#   fly secrets set DEVCTX_SUPABASE_URL=https://xxxx.supabase.co \
+#                   DEVCTX_SUPABASE_KEY=... DEVCTX_SUPABASE_TEAM=<team-uuid>
+
+app = "devctxengine-demo"
+primary_region = "mia"
+
+[build]
+
+[env]
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory = "1gb"   # bump to 2gb if the model load or a large index OOMs

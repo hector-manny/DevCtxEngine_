@@ -1,0 +1,5 @@
+# Shell scripts must keep LF endings or Docker fails with
+# "exec /usr/local/bin/entrypoint.sh: no such file or directory" on Windows.
+*.sh text eol=lf
+deploy/entrypoint.sh text eol=lf
+install.sh text eol=lf

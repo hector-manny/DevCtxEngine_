@@ -1,0 +1,22 @@
+# Build output and caches — never ship these into the build context
+target/
+.devctx/
+.devctx-test-models/
+.fastembed_cache/
+**/*.duckdb
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.db-journal
+
+# Agent / tooling workspace
+.claude/
+
+# VCS noise we don't need inside the image (the build does `devctx init`,
+# which does not require git history)
+.git/
+
+# OS / editor
+.idea/
+.vscode/
+.DS_Store
