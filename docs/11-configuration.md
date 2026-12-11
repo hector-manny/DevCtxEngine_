@@ -174,7 +174,7 @@ Read by `install.sh` / `install.ps1`, not by the binary — they apply before
 |---|---|
 | `DEVCTX_BIN_DIR` | Where to install. Default `~/.local/bin` (Linux/macOS), `%LOCALAPPDATA%\devctx\bin` (Windows). |
 | `DEVCTX_VERSION` | Install a specific tag. Without it, the latest release. |
-| `DEVCTX_REPO` | Repository to download from. Default `hector-manny/DevCtxEngine`; override to use your own. |
+| `DEVCTX_REPO` | Repository to download from. Default `hector-manny/DevCtxEngine_`; override to use your own. |
 
 ### Why the database limits exist
 

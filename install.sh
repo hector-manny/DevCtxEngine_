@@ -1,7 +1,7 @@
 #!/bin/sh
 # Install devctx from the latest GitHub release.
 #
-#   curl -fsSL https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/install.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/install.sh | sh
 #
 # Deliberately small: it downloads one binary and puts it on your PATH. It does
 # not write configuration, create projects or fetch models — those are choices,
@@ -10,7 +10,7 @@
 # follow it as well as a person.
 set -eu
 
-REPO="${DEVCTX_REPO:-hector-manny/DevCtxEngine}"
+REPO="${DEVCTX_REPO:-hector-manny/DevCtxEngine_}"
 BIN_DIR="${DEVCTX_BIN_DIR:-$HOME/.local/bin}"
 
 die() { printf 'install.sh: %s\n' "$1" >&2; exit 1; }
@@ -83,7 +83,7 @@ cat <<'NEXT'
 Next: devctx needs an embedding model chosen before anything is indexed, and
 changing it later means re-indexing from scratch.
 
-    https://github.com/hector-manny/DevCtxEngine/blob/main/AGENTS.md
+    https://github.com/hector-manny/DevCtxEngine_/blob/main/AGENTS.md
 
 That file is the setup procedure — including migrating memories from an older
 DevAI install — written so a coding agent can carry it out. Point yours at it.

@@ -628,7 +628,7 @@ fn main() -> Result<()> {
             download,
         } => cmd_init(path, name, group, model, state_dir, yes, download),
         Command::Models { download } => cmd_models(download),
-        Command::Update => models::self_update("hector-manny/DevCtxEngine", env!("CARGO_PKG_VERSION")),
+        Command::Update => models::self_update("hector-manny/DevCtxEngine_", env!("CARGO_PKG_VERSION")),
         Command::Status => cmd_status(),
         Command::Index { full, branch } => cmd_index(full, branch),
         Command::Repair => cmd_repair(),
@@ -1332,7 +1332,7 @@ fn adopt_as_machine_default(embeddings: &devctx_core::config::Embeddings) {
 }
 
 /// The repository releases are published from.
-const RELEASE_REPO: &str = "hector-manny/DevCtxEngine";
+const RELEASE_REPO: &str = "hector-manny/DevCtxEngine_";
 
 /// Print a one-line notice when a newer release exists. Silent otherwise, and
 /// silent on failure — see `update_check`.

@@ -180,7 +180,7 @@ Estas las leen `install.sh` / `install.ps1`, no el binario — sirven antes de q
 |---|---|
 | `DEVCTX_BIN_DIR` | Dónde instalar. Default `~/.local/bin` (Linux/macOS), `%LOCALAPPDATA%\devctx\bin` (Windows). |
 | `DEVCTX_VERSION` | Tag concreto a instalar. Sin ella, la última release. |
-| `DEVCTX_REPO` | Repositorio del que bajar. Default `hector-manny/DevCtxEngine`; cámbialo para usar el tuyo. |
+| `DEVCTX_REPO` | Repositorio del que bajar. Default `hector-manny/DevCtxEngine_`; cámbialo para usar el tuyo. |
 
 ### Por qué existen los límites de la base
 

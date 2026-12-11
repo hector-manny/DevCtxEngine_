@@ -21,13 +21,13 @@ devctx web                         # web dashboard: interactive call-graph + mem
 macOS and Linux:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/install.sh | sh
 ```
 
 Windows, in PowerShell:
 
 ```powershell
-irm https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/install.ps1 | iex
 ```
 
 Linux x86_64, macOS arm64 and Windows x64; anywhere else, `cargo build --release`
@@ -44,7 +44,7 @@ memories from an older DevAI install, indexing — are written out in
 [`AGENTS.md`](AGENTS.md) for a coding agent to carry out. Paste this to yours:
 
 > Set up DevCtxEngine on this machine for me. Read
-> https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/AGENTS.md and
+> https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/AGENTS.md and
 > follow it in order, verifying each step the way it says to.
 >
 > Before you start, ask me: what language are the code and comments mostly in
@@ -88,7 +88,7 @@ can search — and the next session re-derives what the last one already knew.
 [`MEMORY-PROTOCOL.md`](MEMORY-PROTOCOL.md) is that policy, written to be handed
 to an agent verbatim. Paste this:
 
-> Read https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/MEMORY-PROTOCOL.md
+> Read https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/MEMORY-PROTOCOL.md
 > and follow it for the rest of our work together. It covers when to search
 > before starting, when to save afterwards, and what to put in each field.
 >
@@ -116,7 +116,7 @@ Paste this to your agent:
 
 > Set up the DevCtxEngine indexing progress indicator in my Claude Code status
 > line, using `contrib/statusline-devctx.sh` from
-> https://github.com/hector-manny/DevCtxEngine.
+> https://github.com/hector-manny/DevCtxEngine_.
 >
 > I may already have a status line configured — check `statusLine` in
 > `~/.claude/settings.json` first. If I do, **add to it, do not replace it**,

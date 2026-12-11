@@ -23,7 +23,7 @@ members = [
 version = "0.10.0"
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/hector-manny/DevCtxEngine"
+repository = "https://github.com/hector-manny/DevCtxEngine_"
 rust-version = "1.82"
 
 [workspace.dependencies]

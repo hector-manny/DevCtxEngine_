@@ -1,6 +1,6 @@
 # Install devctx from the latest GitHub release, on Windows.
 #
-#   irm https://raw.githubusercontent.com/hector-manny/DevCtxEngine/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/hector-manny/DevCtxEngine_/main/install.ps1 | iex
 #
 # The counterpart of install.sh, and deliberately the same shape: it downloads
 # one binary and puts it on your PATH. It writes no configuration, creates no
@@ -14,7 +14,7 @@
 
 $ErrorActionPreference = 'Stop'
 
-$repo   = if ($env:DEVCTX_REPO)    { $env:DEVCTX_REPO }    else { 'hector-manny/DevCtxEngine' }
+$repo   = if ($env:DEVCTX_REPO)    { $env:DEVCTX_REPO }    else { 'hector-manny/DevCtxEngine_' }
 $binDir = if ($env:DEVCTX_BIN_DIR) { $env:DEVCTX_BIN_DIR } else { Join-Path $env:LOCALAPPDATA 'devctx\bin' }
 
 function Die($msg) { Write-Error "install.ps1: $msg"; exit 1 }
